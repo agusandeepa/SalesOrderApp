@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "mi2QXHKiDTfAkvW22PZoIp5GgaGT0BDwAvI1C7e/NSs=",
+  "Source": "SalesOrderApp.API",
+  "BasePath": "_content/SalesOrderApp.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

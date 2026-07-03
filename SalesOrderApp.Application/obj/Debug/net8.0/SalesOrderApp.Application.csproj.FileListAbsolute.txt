@@ -1,0 +1,15 @@
+C:\Users\Asus\Desktop\SalesOrderApp\SalesOrderApp.Application\bin\Debug\net8.0\SalesOrderApp.Application.deps.json
+C:\Users\Asus\Desktop\SalesOrderApp\SalesOrderApp.Application\bin\Debug\net8.0\SalesOrderApp.Application.dll
+C:\Users\Asus\Desktop\SalesOrderApp\SalesOrderApp.Application\bin\Debug\net8.0\SalesOrderApp.Application.pdb
+C:\Users\Asus\Desktop\SalesOrderApp\SalesOrderApp.Application\bin\Debug\net8.0\SalesOrderApp.Domain.dll
+C:\Users\Asus\Desktop\SalesOrderApp\SalesOrderApp.Application\bin\Debug\net8.0\SalesOrderApp.Domain.pdb
+C:\Users\Asus\Desktop\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\SalesOrderApp.Application.csproj.AssemblyReference.cache
+C:\Users\Asus\Desktop\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\SalesOrderApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\SalesOrderApp.Application.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\SalesOrderApp.Application.AssemblyInfo.cs
+C:\Users\Asus\Desktop\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\SalesOrderApp.Application.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\SalesOrd.F5DF71EE.Up2Date
+C:\Users\Asus\Desktop\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\SalesOrderApp.Application.dll
+C:\Users\Asus\Desktop\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\refint\SalesOrderApp.Application.dll
+C:\Users\Asus\Desktop\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\SalesOrderApp.Application.pdb
+C:\Users\Asus\Desktop\SalesOrderApp\SalesOrderApp.Application\obj\Debug\net8.0\ref\SalesOrderApp.Application.dll

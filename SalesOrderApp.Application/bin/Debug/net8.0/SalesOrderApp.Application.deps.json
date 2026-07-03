@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SalesOrderApp.Application/1.0.0": {
+        "dependencies": {
+          "SalesOrderApp.Domain": "1.0.0"
+        },
+        "runtime": {
+          "SalesOrderApp.Application.dll": {}
+        }
+      },
+      "SalesOrderApp.Domain/1.0.0": {
+        "runtime": {
+          "SalesOrderApp.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SalesOrderApp.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SalesOrderApp.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
